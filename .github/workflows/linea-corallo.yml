@@ -1,0 +1,41 @@
+name: Linea Corallo
+
+on:
+  schedule:
+    - cron: "23 5,17 * * *" # Twice a day, away from the top of the hour when GitHub queues are full.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "linea-corallo/**"
+      - "!linea-corallo/out/**"
+      - ".github/workflows/linea-corallo.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linea-corallo
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Count and draw
+        run: node linea-corallo/main.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish
+        run: |
+          git add README.md linea-corallo/out
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "chore: redraw Linea Corallo"
+          git pull --quiet --rebase origin main
+          git push --quiet

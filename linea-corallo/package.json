@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "draw": "node main.ts",
+    "redraw": "node main.ts --cached"
+  }
+}
