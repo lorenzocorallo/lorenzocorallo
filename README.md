@@ -4,7 +4,7 @@
 
 <br>
 
-<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 38% of PoliNetwork’s code: 220,036 of 573,912 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 77%, backend 52%, admin 46%, auth 46%, web 18%, aule 11%."></picture></a></p>
+<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 37% of PoliNetwork’s code: 220,009 of 598,111 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 77%, backend 48%, auth 46%, admin 41%, web 18%, aule 11%."></picture></a></p>
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br>
 
-<p><a href="https://github.com/pulls?q=is%3Apr+author%3Alorenzocorallo+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/pulls-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/pulls-dark.svg"><img src="./linea-corallo/out/pulls-light.svg" width="100%" alt="Half of my pull requests are merged within 16 minutes. 25% within 3 minutes, 50% within 16 minutes, 75% within 5 hours, 90% within 2 days. 779 merged out of 839 opened."></picture></a></p>
+<p><a href="https://github.com/pulls?q=is%3Apr+author%3Alorenzocorallo+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/pulls-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/pulls-dark.svg"><img src="./linea-corallo/out/pulls-light.svg" width="100%" alt="Half of my pull requests are merged within 16 minutes. 25% within 3 minutes, 50% within 16 minutes, 75% within 5 hours, 90% within 2 days. 779 merged out of 840 opened."></picture></a></p>
 
 <br>
 
