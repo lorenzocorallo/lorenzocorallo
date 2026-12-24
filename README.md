@@ -1,10 +1,10 @@
 <!-- Written by linea-corallo/main.ts. Edit that instead: changes made here are overwritten twice a day. -->
 
-<p><a href="https://github.com/lorenzocorallo?tab=repositories"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/map-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/map-dark.svg"><img src="./linea-corallo/out/map-light.svg" width="100%" alt="Linea Corallo, a metro map of my 2,044 public commits since 2020. Stops: AmazonLivePrice (6), schoolboard (15), matchboard (60), .dotfiles (109), aoc (16), TheTOLProject (34), Rankings (247), GraduatorieScriptCSharp (79), mom-phrases (26), rankings-backend-go (80), web (85), sharetimer (46), backend (180), terraform (59), polinetwork-cd (121), admin (178), telegram (139), polinet.cc (15), megadw (21), auth (62), aule (20), ai-service-desk-agent (32), esign (44), fastweb-ai-hack (49), vault (78), vigab.cc (70)."></picture></a></p>
+<p><a href="https://github.com/lorenzocorallo?tab=repositories"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/map-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/map-dark.svg"><img src="./linea-corallo/out/map-light.svg" width="100%" alt="Linea Corallo, a metro map of my 2,075 public commits since 2020. Stops: AmazonLivePrice (6), schoolboard (15), matchboard (60), .dotfiles (109), aoc (16), TheTOLProject (34), Rankings (247), GraduatorieScriptCSharp (79), mom-phrases (26), rankings-backend-go (80), web (92), sharetimer (46), backend (185), terraform (59), polinetwork-cd (121), admin (180), telegram (141), polinet.cc (15), megadw (21), auth (64), aule (20), ai-service-desk-agent (32), esign (44), fastweb-ai-hack (49), vault (78), vigab.cc (70)."></picture></a></p>
 
 <br>
 
-<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 37% of PoliNetwork’s code: 222,834 of 601,986 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 77%, backend 48%, auth 46%, admin 41%, web 18%, aule 11%."></picture></a></p>
+<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 38% of PoliNetwork’s code: 228,821 of 608,126 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 73%, backend 48%, auth 46%, admin 41%, web 29%, aule 11%."></picture></a></p>
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br>
 
-<p><a href="https://github.com/pulls?q=is%3Apr+author%3Alorenzocorallo+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/pulls-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/pulls-dark.svg"><img src="./linea-corallo/out/pulls-light.svg" width="100%" alt="Half of my pull requests are merged within 18 minutes. 25% within 3 minutes, 50% within 18 minutes, 75% within 6 hours, 90% within 2 days. 794 merged out of 840 opened."></picture></a></p>
+<p><a href="https://github.com/pulls?q=is%3Apr+author%3Alorenzocorallo+is%3Amerged+is%3Apublic"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/pulls-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/pulls-dark.svg"><img src="./linea-corallo/out/pulls-light.svg" width="100%" alt="Half of my pull requests are merged within 19 minutes. 25% within 3 minutes, 50% within 19 minutes, 75% within 7 hours, 90% within 2 days. 810 merged out of 845 opened."></picture></a></p>
 
 <br>
 
