@@ -4,7 +4,7 @@
 
 <br>
 
-<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 37% of PoliNetwork’s code: 228,783 of 610,773 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 67%, backend 48%, auth 46%, admin 41%, web 29%, aule 11%."></picture></a></p>
+<p><a href="https://github.com/PoliNetworkOrg"><picture><source media="(max-width: 640px)" srcset="./linea-corallo/out/share-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./linea-corallo/out/share-dark.svg"><img src="./linea-corallo/out/share-light.svg" width="100%" alt="I wrote 37% of PoliNetwork’s code: 228,765 of 616,716 lines in its public repositories. vault 100%, esign 100%, rankings-backend-go 100%, terraform 99%, Rankings 98%, polinetwork-cd 89%, telegram 67%, backend 46%, auth 46%, admin 41%, web 29%, aule 11%."></picture></a></p>
 
 <br>
 
@@ -16,4 +16,4 @@
 
 <br>
 
-<sub>Drawn from public git history, line by line, twice a day. Last run: 25 December 2026. <a href="./linea-corallo">How it works</a></sub>
+<sub>Drawn from public git history, line by line, twice a day. Last run: 26 December 2026. <a href="./linea-corallo">How it works</a></sub>
